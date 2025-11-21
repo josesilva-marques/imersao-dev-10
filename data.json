@@ -1,0 +1,182 @@
+[
+  {
+    "nome": "Cristiano Ronaldo",
+    "descricao": "Jogador de futebol disciplinado",
+    "ano": 1985,
+    "link": "https://pt.wikipedia.org/wiki/Cristiano_Ronaldo#:~:text=Quando%20Ronaldo%20tinha%20quinze%20anos,de%20ser%20campe%C3%A3o%20pelo%20Sporting."
+  },
+  {
+    "nome": "Messi",
+    "descricao": "Jogador de futebol com qualidade técnica",
+    "ano": 1987,
+    "link": "https://pt.wikipedia.org/wiki/Lionel_Messi"
+  },
+  {
+    "nome": "Neymar",
+    "descricao": "Jogador de futebol brasileiro conhecido por sua habilidade, drible e velocidade.",
+    "ano": 1992,
+    "link": "https://pt.wikipedia.org/wiki/Neymar"
+  },
+  {
+    "nome": "Pelé",
+    "descricao": "Considerado um dos maiores futebolistas de todos os tempos, 'O Rei do Futebol'.",
+    "ano": 1940,
+    "link": "https://pt.wikipedia.org/wiki/Pel%C3%A9"
+  },
+  {
+    "nome": "Maradona",
+    "descricao": "Futebolista argentino icônico, famoso pela 'Mão de Deus' e o 'Gol do Século'.",
+    "ano": 1960,
+    "link": "https://pt.wikipedia.org/wiki/Diego_Maradona"
+  },
+  {
+    "nome": "Ronaldo Nazário",
+    "descricao": "Conhecido como 'Fenômeno', foi um dos atacantes mais letais e habilidosos da história.",
+    "ano": 1976,
+    "link": "https://pt.wikipedia.org/wiki/Ronaldo_Naz%C3%A1rio"
+  },
+  {
+    "nome": "Zinedine Zidane",
+    "descricao": "Maestro do meio-campo francês, conhecido por sua elegância, visão de jogo e técnica apurada.",
+    "ano": 1972,
+    "link": "https://pt.wikipedia.org/wiki/Zin%C3%A9dine_Zidane"
+  },
+  {
+    "nome": "Johan Cruyff",
+    "descricao": "Lenda holandesa, personificação do 'Futebol Total', revolucionou o esporte como jogador e treinador.",
+    "ano": 1947,
+    "link": "https://pt.wikipedia.org/wiki/Johan_Cruyff"
+  },
+  {
+    "nome": "Ronaldinho Gaúcho",
+    "descricao": "Famoso pelo seu sorriso e futebol alegre, foi um dos jogadores mais habilidosos e criativos de sua geração.",
+    "ano": 1980,
+    "link": "https://pt.wikipedia.org/wiki/Ronaldinho_Ga%C3%BAcho"
+  },
+  {
+    "nome": "Franz Beckenbauer",
+    "descricao": "Apelidado de 'Der Kaiser', foi um defensor alemão que redefiniu a posição de líbero, ganhando a Copa do Mundo como jogador e técnico.",
+    "ano": 1945,
+    "link": "https://pt.wikipedia.org/wiki/Franz_Beckenbauer"
+  },
+  {
+    "nome": "Michel Platini",
+    "descricao": "Meio-campista francês, um dos maiores cobradores de falta da história e vencedor de três Bolas de Ouro consecutivas.",
+    "ano": 1955,
+    "link": "https://pt.wikipedia.org/wiki/Michel_Platini"
+  },
+  {
+    "nome": "Gerd Müller",
+    "descricao": "Atacante alemão conhecido como 'Der Bomber', um dos maiores artilheiros da história do futebol mundial.",
+    "ano": 1945,
+    "link": "https://pt.wikipedia.org/wiki/Gerd_M%C3%BCller"
+  },
+  {
+    "nome": "Ferenc Puskás",
+    "descricao": "Líder da lendária seleção húngara dos anos 50, famoso por seu chute potente com a perna esquerda.",
+    "ano": 1927,
+    "link": "https://pt.wikipedia.org/wiki/Ferenc_Pusk%C3%A1s"
+  },
+  {
+    "nome": "Alfredo Di Stéfano",
+    "descricao": "Atacante argentino-espanhol que liderou o Real Madrid na conquista de cinco Copas dos Campeões consecutivas.",
+    "ano": 1926,
+    "link": "https://pt.wikipedia.org/wiki/Alfredo_Di_St%C3%A9fano"
+  },
+  {
+    "nome": "Eusébio",
+    "descricao": "Conhecido como 'Pantera Negra', foi um atacante português de origem moçambicana, ídolo do Benfica e da seleção portuguesa.",
+    "ano": 1942,
+    "link": "https://pt.wikipedia.org/wiki/Eus%C3%A9bio"
+  },
+  {
+    "nome": "Zico",
+    "descricao": "Apelidado de 'Galinho de Quintino', é um dos maiores ídolos da história do Flamengo e um exímio cobrador de faltas.",
+    "ano": 1953,
+    "link": "https://pt.wikipedia.org/wiki/Zico"
+  },
+  {
+    "nome": "Garrincha",
+    "descricao": "Conhecido como 'Anjo das Pernas Tortas', foi um ponta-direita brasileiro famoso por seus dribles desconcertantes.",
+    "ano": 1933,
+    "link": "https://pt.wikipedia.org/wiki/Garrincha"
+  },
+  {
+    "nome": "Sócrates",
+    "descricao": "Meio-campista brasileiro, conhecido como 'Doutor' por ser formado em medicina, foi um jogador elegante e líder da 'Democracia Corinthiana'.",
+    "ano": 1954,
+    "link": "https://pt.wikipedia.org/wiki/S%C3%B3crates"
+  },
+  {
+    "nome": "Romário",
+    "descricao": "Atacante brasileiro conhecido como 'Baixinho', foi um finalizador letal e peça chave na conquista da Copa do Mundo de 1994.",
+    "ano": 1966,
+    "link": "https://pt.wikipedia.org/wiki/Rom%C3%A1rio"
+  },
+  {
+    "nome": "Paolo Maldini",
+    "descricao": "Defensor italiano, um dos maiores da história, que jogou toda a sua carreira no AC Milan, famoso por sua longevidade e classe.",
+    "ano": 1968,
+    "link": "https://pt.wikipedia.org/wiki/Paolo_Maldini"
+  },
+  {
+    "nome": "Roberto Baggio",
+    "descricao": "Atacante italiano conhecido como 'Il Divin Codino', famoso por sua habilidade técnica e o pênalti perdido na final da Copa de 1994.",
+    "ano": 1967,
+    "link": "https://pt.wikipedia.org/wiki/Roberto_Baggio"
+  },
+  {
+    "nome": "Marco van Basten",
+    "descricao": "Atacante holandês de finalização primorosa, cuja carreira foi interrompida precocemente por lesões.",
+    "ano": 1964,
+    "link": "https://pt.wikipedia.org/wiki/Marco_van_Basten"
+  },
+  {
+    "nome": "Lev Yashin",
+    "descricao": "Goleiro soviético apelidado de 'Aranha Negra', o único goleiro na história a ganhar a Bola de Ouro.",
+    "ano": 1929,
+    "link": "https://pt.wikipedia.org/wiki/Lev_Yashin"
+  },
+  {
+    "nome": "George Best",
+    "descricao": "Atacante norte-irlandês do Manchester United, famoso tanto por seu talento em campo quanto por seu estilo de vida extravagante.",
+    "ano": 1946,
+    "link": "https://pt.wikipedia.org/wiki/George_Best"
+  },
+  {
+    "nome": "Thierry Henry",
+    "descricao": "Atacante francês, maior artilheiro da história do Arsenal, conhecido por sua velocidade, elegância e finalização precisa.",
+    "ano": 1977,
+    "link": "https://pt.wikipedia.org/wiki/Thierry_Henry"
+  },
+  {
+    "nome": "Andrés Iniesta",
+    "descricao": "Meio-campista espanhol, peça fundamental do Barcelona e da seleção espanhola, autor do gol do título da Copa do Mundo de 2010.",
+    "ano": 1984,
+    "link": "https://pt.wikipedia.org/wiki/Andr%C3%A9s_Iniesta"
+  },
+  {
+    "nome": "Xavi Hernández",
+    "descricao": "Maestro do meio-campo do Barcelona e da Espanha, conhecido por sua incrível visão de jogo e precisão nos passes.",
+    "ano": 1980,
+    "link": "https://pt.wikipedia.org/wiki/Xavi_Hern%C3%A1ndez"
+  },
+  {
+    "nome": "Kaká",
+    "descricao": "Meio-campista brasileiro, vencedor da Bola de Ouro em 2007, famoso por suas arrancadas e finalizações de média distância.",
+    "ano": 1982,
+    "link": "https://pt.wikipedia.org/wiki/Kak%C3%A1_(futebolista)"
+  },
+  {
+    "nome": "Luka Modrić",
+    "descricao": "Meio-campista croata, vencedor da Bola de Ouro em 2018, conhecido por sua visão de jogo, controle de bola e passes precisos.",
+    "ano": 1985,
+    "link": "https://pt.wikipedia.org/wiki/Luka_Modri%C4%87"
+  },
+  {
+    "nome": "Kylian Mbappé",
+    "descricao": "Atacante francês conhecido por sua velocidade explosiva, dribles e capacidade de finalização, campeão do mundo em 2018.",
+    "ano": 1998,
+    "link": "https://pt.wikipedia.org/wiki/Kylian_Mbapp%C3%A9"
+  }
+]
